@@ -1,0 +1,330 @@
+/* ========================================================
+   Smart Student Career & Internship Management System
+   Theme Stylesheet (Bootstrap 5 Enhancements)
+   Primary: #002147 | Gold: #ffb400 | Dark: #001229 | Light: #f8f9fa
+   ======================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary-navy: #002147;
+  --primary-dark: #001229;
+  --accent-gold: #ffb400;
+  --accent-gold-hover: #e09f00;
+  --accent-blue: #0284c7;
+  --bg-light: #f8f9fa;
+  --card-bg: #ffffff;
+  --text-dark: #001229;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 33, 71, 0.12), 0 8px 10px -6px rgba(0, 33, 71, 0.06);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+}
+
+.main-content {
+  flex: 1 0 auto;
+}
+
+/* Navbar Custom Styling */
+.navbar-custom {
+  background: var(--primary-dark);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--accent-gold);
+  padding: 0.85rem 0;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom .navbar-brand {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+.navbar-custom .navbar-brand span {
+  color: var(--accent-gold);
+}
+
+.navbar-custom .nav-link {
+  color: #cbd5e1;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: all 0.2s ease;
+  border-radius: var(--radius-sm);
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-custom .btn-accent {
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-hover));
+  color: #001229;
+  font-weight: 700;
+  border: none;
+  box-shadow: 0 4px 12px rgba(255, 180, 0, 0.3);
+}
+
+.navbar-custom .btn-accent:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 180, 0, 0.4);
+  color: #000;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-navy) 50%, #0f172a 100%);
+  color: #ffffff;
+  padding: 5rem 0 6rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-title {
+  font-size: 3.2rem;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #cbd5e1;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* Card Styling */
+.custom-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+}
+
+/* Internship Cards */
+.internship-card {
+  border-left: 4px solid var(--accent-gold);
+}
+
+.company-logo-placeholder {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary-navy), var(--primary-dark));
+  color: var(--accent-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.4rem;
+  border: 1px solid var(--accent-gold);
+}
+
+.stipend-tag {
+  color: #15803d;
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+/* Stat Cards */
+.stat-card {
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--primary-navy);
+}
+
+.stat-label {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-top: 0.35rem;
+}
+
+/* Soft Badge Colors */
+.bg-soft-primary { background-color: #e0f2fe !important; color: #0369a1 !important; }
+.bg-soft-info { background-color: #e0f2fe !important; color: #0284c7 !important; }
+.bg-soft-purple { background-color: #f3e8ff !important; color: #6b21a8 !important; }
+.bg-soft-success { background-color: #dcfce7 !important; color: #15803d !important; }
+.bg-soft-warning { background-color: #fef3c7 !important; color: #b45309 !important; }
+
+/* Footer */
+.footer-custom {
+  background: var(--primary-dark);
+  color: #94a3b8;
+  padding: 4rem 0 2rem 0;
+  margin-top: 4rem;
+  border-top: 3px solid var(--accent-gold);
+}
+
+.footer-custom h5 {
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.footer-custom a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-custom a:hover {
+  color: var(--accent-gold);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 991.98px) {
+  .hero-title { font-size: 2.3rem; }
+  .hero-section { padding: 3rem 0 4rem 0; }
+}
+
+/* ========================================================
+   Internship Details Page - Layout Fixes
+   ======================================================== */
+
+/* Prevent horizontal overflow on all pages */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Fix: sticky-top on sidebar card requires the parent row to use
+   align-items-start so columns don't stretch to full height,
+   which would prevent sticky from working. */
+.align-items-start > [class*="col-"] {
+  align-self: flex-start;
+}
+
+/* Internship Details Sidebar Card (sticky) */
+.internship-sidebar-card {
+  position: sticky;
+  top: 90px; /* accounts for navbar height + small buffer */
+  z-index: 10;
+  /* Remove the hover transform so sticky positioning is never broken */
+  transition: box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Override base .custom-card hover transform for the sticky sidebar only */
+.internship-sidebar-card:hover {
+  transform: none;
+  box-shadow: var(--shadow-lg);
+  border-color: #cbd5e1;
+}
+
+/* Ensure proper spacing between the two columns on medium screens */
+@media (min-width: 992px) {
+  .internship-sidebar-card {
+    top: 90px;
+  }
+}
+
+/* Tablet: stack sidebar below main content */
+@media (max-width: 991.98px) {
+  .internship-sidebar-card {
+    position: relative;
+    top: auto;
+    z-index: auto;
+  }
+}
+
+/* Internship details main content card: no hover movement */
+.internship-main-card {
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.internship-main-card:hover {
+  transform: none;
+  box-shadow: var(--shadow-lg);
+  border-color: #cbd5e1;
+}
+
+/* Application Summary info rows — proper alignment */
+.internship-sidebar-card .d-flex.justify-content-between {
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.internship-sidebar-card .d-flex.justify-content-between .text-muted {
+  flex-shrink: 0;
+}
+
+.internship-sidebar-card .d-flex.justify-content-between .fw-semibold,
+.internship-sidebar-card .d-flex.justify-content-between .text-success {
+  text-align: right;
+  word-break: break-word;
+  max-width: 60%;
+}
+
+/* Mobile: full-width layout for the details page */
+@media (max-width: 575.98px) {
+  .internship-sidebar-card .d-flex.justify-content-between .fw-semibold,
+  .internship-sidebar-card .d-flex.justify-content-between .text-success {
+    max-width: 100%;
+    text-align: left;
+  }
+}
+
+/* Navbar z-index — ensure it always sits above page content */
+.navbar-custom.sticky-top {
+  z-index: 1030;
+}
